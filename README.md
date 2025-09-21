@@ -1,9 +1,9 @@
-Logistic Regression from Scratch
+# Logistic Regression from Scratch
 
-Overview
+## Overview
 This project demonstrates a manual implementation of logistic regression for classification, and compares its performance with the standard scikit-learn implementation. The goal is to gain a deeper understanding of the underlying mathematics, optimization (gradient descent), and practical evaluation metrics.
 
-Features
+## Features
 
 Manual Implementation: Built logistic regression from scratch using NumPy, implementing the sigmoid function, cost calculation, and gradient descent.
 
